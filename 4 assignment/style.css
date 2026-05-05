@@ -1,0 +1,50 @@
+body {
+  text-align:center;
+  font-family:Arial;
+  background:#eee;
+}
+
+.table {
+  display:grid;
+  grid-template-columns:repeat(18,60px);
+  gap:6px;
+  justify-content:center;
+}
+
+.e {
+  height:60px;
+  border-radius:8px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:bold;
+}
+
+/* GAP FIX */
+.gap {
+  grid-column: span 10;
+}
+
+/* COLORS */
+.alkali {background:#ff6b6b;}
+.alkaline {background:#ffa94d;}
+.transition {background:#ffd43b;}
+.metal {background:#4dabf7;}
+.metalloid {background:#63e6be;}
+.nonmetal {background:#66d9e8;}
+.halogen {background:#8ce99a;}
+.noble {background:#f783ac;}
+.lanth {background:#b197fc;}
+.act {background:#da77f2;}
+
+.bottom {
+  display:grid;
+  grid-template-columns:repeat(14,60px);
+  gap:6px;
+  justify-content:center;
+  margin-top:20px;
+}
+
+h2 {
+  margin-top:20px;
+}
